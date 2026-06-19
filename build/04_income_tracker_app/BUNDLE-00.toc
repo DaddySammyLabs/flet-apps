@@ -1,0 +1,3 @@
+([('04_income_tracker_app',
+   '/Users/samy_yusuf/Python_Developer/05_graphic_flet/dist/04_income_tracker_app',
+   'EXECUTABLE')],)
